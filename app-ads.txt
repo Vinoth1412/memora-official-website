@@ -1,0 +1,2 @@
+# Memora app-ads.txt
+# Add authorized advertising-system entries here if Memora uses ads.
